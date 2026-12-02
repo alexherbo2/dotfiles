@@ -55,6 +55,7 @@ Command | Description
 `g w` | enter jump mode (select mode: replace)
 `g shift-w` | enter jump mode (select mode: extend)
 `g alt-w` | enter jump mode (select mode: append)
+`g 8` | show information about each character in selection
 `v` | enter extend mode
 `v n` | add next search match
 `v` ... | ...

@@ -14,11 +14,19 @@ config_options: []
 aliases: []
 " chr %{
   eval -save-regs "a" %{
-    reg a
     eval -draft %{
       exec "s.<ret>"
-      eval -itersel %{
-        reg a %reg{a} %val{selection} %val{cursor_char_value} %val{cursor_char_value} %val{cursor_char_value}
+      eval -draft %{
+        exec ","
+        reg a %val{selection} %val{cursor_char_value} %val{cursor_char_value} %val{cursor_char_value}
+      }
+      eval -draft %{
+        try %{
+          exec "<a-,>"
+          eval -itersel %{
+            reg a %reg{a} %val{selection} %val{cursor_char_value} %val{cursor_char_value} %val{cursor_char_value}
+          }
+        }
       }
     }
     fifo -append -name "*chr*" printf '"%s" (U+%04x) Dec %d Hex %02x\n' %reg{a}

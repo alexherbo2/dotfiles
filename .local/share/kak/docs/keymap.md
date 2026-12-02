@@ -70,6 +70,10 @@ Command | Description
 `space o m` | `*find*` open selected files in mpv
 `space o enter` | `*ls*` open selected files in the user’s preferred application
 `space o m` | `*ls*` open selected files in mpv
+`space ctrl-q` | quit current client
+`space ctrl-w` | delete current buffer
+`space ctrl-s` | save current buffer to its file
+`space ctrl-s` | goto last accessed buffer
 `alt-space` | open text finder
 `~` | enter letter case mode
 `~` ... | ...

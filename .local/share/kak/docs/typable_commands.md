@@ -17,6 +17,8 @@ Command | Description
 `:fifo` | create a new fifo buffer from command output
 `:nohup` | invoke a utility immune to hangups
 `:ls` | list directory contents
+`:pwd` | show the current working directory name
+`:chr` | show information about each character in selection
 `:explore-file-directory` | open file explorer
 `:cat` | concatenate and insert the content of files below selected text
 `:grep` | search files for a pattern

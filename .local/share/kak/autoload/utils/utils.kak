@@ -6,17 +6,6 @@ def build_regex_highlighter_from_selections %{
   exec -save-regs '' 'y:edit -scratch<ret><a-R>a<ret><esc><a-_>|sort -u | awk ''{ print length, $0 }'' | sort -n -r | cut -d " " -f 2-<ret><a-s>H*'
 }
 
-def show_character_info %{
-  eval -draft %{
-    exec ',;'
-    eval -client %val{client} -verbatim echo -markup %sh{
-      printf '{Information}"%s" (U+%04x) Dec %d Hex %02x\n' "$kak_selection" "$kak_cursor_char_value" "$kak_cursor_char_value" "$kak_cursor_char_value"
-    }
-  }
-}
-
-alias global char show_character_info
-
 def show_definition_preview_hover %{
   lsp-hover
 }

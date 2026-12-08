@@ -19,6 +19,8 @@ Command | Description
 `:ls` | list directory contents
 `:pwd` | show the current working directory name
 `:chr` | show information about each character in selection
+`:du` | estimate file space usage
+`:stat` | show file status
 `:explore-file-directory` | open file explorer
 `:cat` | concatenate and insert the content of files below selected text
 `:grep` | search files for a pattern

@@ -69,8 +69,12 @@ Command | Description
 `space o` | open files in the user’s preferred application
 `space o enter` | `*find*` open selected files in the user’s preferred application
 `space o m` | `*find*` open selected files in mpv
+`space o i` | `*find*` show file status
+`space o shift-i` | `*find*` estimate file space usage
 `space o enter` | `*ls*` open selected files in the user’s preferred application
 `space o m` | `*ls*` open selected files in mpv
+`space o i` | `*ls*` show file status
+`space o shift-i` | `*ls*` estimate file space usage
 `space ctrl-q` | quit current client
 `space ctrl-w` | delete current buffer
 `space ctrl-s` | save current buffer to its file

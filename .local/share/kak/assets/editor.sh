@@ -1,5 +1,8 @@
 #!/bin/sh
 set -e
+status_name=$(mktemp -u)
+mkfifo -- "$status_name"
+trap 'rm -f "$status_name"; echo "eval -buffer $status_name delete-buffer!" | kak -p "$kak_session"' EXIT
 line_number=0
 while :
 do
@@ -34,7 +37,15 @@ realpath -- "$@" |
 sed "1!G;h;\$!d;s/'/''/g" |
 tr "\\n" "\\0" |
 {
+  printf "eval -client '$kak_client' -verbatim edit -- '$status_name'\\n"
   xargs -0 printf "eval -client '$kak_client' -verbatim edit -- '%s'\\n"
   printf "%s\\n" "$kak_client_init"
 } |
 kak -p "$kak_session"
+read -r status < "$status_name" || :
+if [ -z "$status" ]
+then exit 0
+elif [ "$status" -eq "$status" ]
+then exit "$status"
+else exit 1
+fi

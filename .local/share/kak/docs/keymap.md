@@ -5,6 +5,7 @@ TODO: Document keyboard mappings.
 Command | Description
 --- | ---
 `'` | execute next key as alt key
+`alt-escape` | delete current buffer
 `j` | move cursor visual line down
 `k` | move cursor visual line up
 `shift-j` | extend cursor visual line down

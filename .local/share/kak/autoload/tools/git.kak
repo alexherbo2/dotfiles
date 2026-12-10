@@ -7,11 +7,12 @@
 # dependencies: ["fifo"]
 # doc: yes
 # tests: no
-def -docstring '
+def -docstring "
 usage: git [options] [command] [args]
+description: run git command.
 config_options: []
-' git -params .. %{
-  fifo -name "*git*" "git" %arg{@}
+aliases: []
+" git -params .. %{
+  fifo -append -name "*git*" env "kak_session=%val{session}" "kak_client=%val{client}" git -c "core.editor=sh %val{runtime}/assets/editor.sh" %arg{@}
 }
-
 compl git file

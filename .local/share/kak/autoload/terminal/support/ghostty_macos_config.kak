@@ -16,10 +16,7 @@ hook global User 'GHOSTTY_PLATFORM=Darwin' %{
       end tell
     end run
   } '--'
-  set global terminal_tty %sh{
-    ps -o 'tty=' -p "$kak_client_pid" |
-    xargs printf '/dev/%s\n'
-    exit 0
+  nop %{
     osascript -e '
       set kak_client_pid to system attribute "kak_client_pid"
       tell application "Ghostty" to get tty of first terminal whose pid is kak_client_pid

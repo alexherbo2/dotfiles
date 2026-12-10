@@ -4,7 +4,7 @@
 # authors: ["Mathieu Ablasou <taupiqueur.kanto@gmail.com>"]
 # kakoune: 2023-12-12
 # license: MIT
-# dependencies: []
+# dependencies: ["fifo"]
 # doc: yes
 # tests: no
 decl -docstring "
@@ -15,5 +15,5 @@ usage: tty
 description: show the user’s terminal name.
 config_options: [""tty""]
 " tty %{
-  echo -- %opt{tty}
+  fifo -name "*tty*" echo %opt{tty}
 }

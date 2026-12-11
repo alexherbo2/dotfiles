@@ -13,6 +13,6 @@ description: run imv command.
 config_options: []
 aliases: []
 " imv -params .. %{
-  batch -f 'iconv -f "UTF-8" -t "ASCII//TRANSLIT//IGNORE"' -f 'tr "A-Z" "a-z"' -f 'tr -s " ''" "-"' -f 'tr -d "!,?"' -p ":" -M 'mkdir -vp -- "$(dirname -- "$2")" && mv -vi -- "$1" "$2"' -d "rm -vi --" %arg{@}
+  batch -f 'iconv -f "UTF-8" -t "ASCII//TRANSLIT//IGNORE"' -f 'tr "A-Z" "a-z"' -f 'tr -s " ''" "-"' -f 'tr -d "!,?"' -p ':' -M 'mkdir -vp -- "$(dirname -- "$2")" && mv -v -- "$1" "$2"' -d 'rm -v --' %arg{@}
 }
 compl imv file

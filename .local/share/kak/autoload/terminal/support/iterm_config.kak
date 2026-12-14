@@ -3,7 +3,10 @@ hook global User 'TERM_PROGRAM=iTerm.app' %{
   set global terminal_command 'osascript'
   set global terminal_args '-e' %{
     on run argv
-      set kak_client_tty to system attribute "kak_opt_terminal_tty"
+      set kak_client_tty to do shell script "
+        ps -o \"tty=\" -p \"$kak_client_pid\" |
+        xargs printf \"/dev/%s\\\\n\"
+      "
       set kak_session_env_PWD to system attribute "PWD"
       set commandLine to ""
       repeat with arg in {"sh", "-c", "cd -- \"$1\" && shift && exec \"$@\"", "--", kak_session_env_PWD} & argv

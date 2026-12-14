@@ -1,4 +1,4 @@
 # tmux
-hook global User "TERM_PROGRAM=tmux" %{
-  set window window_mode "tmux"
+hook g User "TERM_PROGRAM=tmux" %{
+  set g window_mode "tmux"
 }

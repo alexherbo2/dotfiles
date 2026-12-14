@@ -7,13 +7,24 @@
 # dependencies: ["fifo"]
 # doc: yes
 # tests: no
-decl -docstring "
-tty: ""/dev/tty""
-" str tty "/dev/tty"
 def -docstring "
 usage: tty
 description: show the user’s terminal name.
-config_options: [""tty""]
+config_options: []
+aliases: []
 " tty %{
-  fifo -name "*tty*" echo %opt{tty}
+  fifo -name "*tty*" sh -c %{
+    tty=$(
+      ps -o "tty=" -p "$kak_client_pid" |
+      xargs printf "/dev/%s\\n"
+    )
+    if [ -c "$tty" ]
+    then
+      printf "%s\\n" "$tty"
+      exit 0
+    else
+      printf "not a tty\\n"
+      exit 1
+    fi
+  }
 }

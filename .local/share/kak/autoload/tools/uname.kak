@@ -4,13 +4,14 @@
 # authors: ["Mathieu Ablasou <taupiqueur.kanto@gmail.com>"]
 # kakoune: 2023-12-12
 # license: MIT
-# dependencies: ["platform_name"]
+# dependencies: ["fifo"]
 # doc: yes
 # tests: no
 def -docstring '
 usage: uname
 description: show the operating system name.
-config_options: ["platform_name"]
+config_options: []
+aliases: []
 ' uname %{
-  echo -- %opt{platform_name}
+  fifo -name "*uname*" uname
 }

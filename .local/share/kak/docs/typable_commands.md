@@ -18,6 +18,7 @@ Command | Description
 `:nohup` | invoke a utility immune to hangups
 `:ls` | list directory contents
 `:pwd` | show the current working directory name
+`:xargs` | show args
 `:chr` | show information about each character in selection
 `:du` | estimate file space usage
 `:stat` | show file status

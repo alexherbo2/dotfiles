@@ -42,13 +42,13 @@ add-highlighter shared/kakrc/code/value regex '\bbright-magenta\b|\bbright-yello
 add-highlighter shared/kakrc/comment region '(^|\h)\K#' '$' ref kakrc.comment
 
 # Single quoted strings
-add-highlighter shared/kakrc/string.quoted.single region -recurse "(?<!')('')+(?!')" "(^|\h)\K'" "'(?!')" group
-add-highlighter shared/kakrc/string.quoted.single/escaped regex "''" 0:value
+add-highlighter shared/kakrc/string.quoted.single region -recurse "(?<!')('')+(?!')" "(^|\h)\K'(?:'')*" "'(?!')" group
+add-highlighter shared/kakrc/string.quoted.single/escaped regex "'\K''|''" 0:value
 add-highlighter shared/kakrc/string.quoted.single/raw ref kakrc.string
 
 # Double quoted strings
-add-highlighter shared/kakrc/string.quoted.double region -recurse '(?<!")("")+(?!")' '(^|\h)\K"' '"(?!")' group
-add-highlighter shared/kakrc/string.quoted.double/escaped regex '""|%%' 0:value
+add-highlighter shared/kakrc/string.quoted.double region -recurse '(?<!")("")+(?!")' '(^|\h)\K"(?:"")*' '"(?!")' group
+add-highlighter shared/kakrc/string.quoted.double/escaped regex '"\K""|""|%%' 0:value
 add-highlighter shared/kakrc/string.quoted.double/interpolated ref kakrc.string.interpolated
 
 # Command completion via shell scripts

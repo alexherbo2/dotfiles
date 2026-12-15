@@ -16,3 +16,4 @@ map -docstring 'enter jump mode (select mode: replace)' global goto w '<esc>:ent
 map -docstring 'enter jump mode (select mode: extend)' global goto W '<esc>:enter_jump_mode_with_extend_select_mode<ret>'
 map -docstring 'enter jump mode (select mode: append)' global goto <a-w> '<esc>:enter_jump_mode_with_append_select_mode<ret>'
 map -docstring 'show information about each character in selection' global goto 8 '<esc>:chr<ret>'
+map -docstring 'show joined selections' global goto '%' '<esc>:xargs %reg{.}<ret>'

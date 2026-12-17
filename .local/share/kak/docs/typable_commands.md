@@ -18,6 +18,8 @@ Command | Description
 `:nohup` | invoke a utility immune to hangups
 `:ls` | list directory contents
 `:pwd` | show the current working directory name
+`:chmod` | change the file mode
+`:chown` | change the file ownership
 `:xargs` | show args
 `:chr` | show information about each character in selection
 `:du` | estimate file space usage

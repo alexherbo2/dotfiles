@@ -60,6 +60,9 @@ view ~/manga
 view ~/series
 view ~/anime
 view ~/movies"
+hook g User "TERM_PROGRAM=Apple_Terminal" %{
+  set g clipboard_provider "pasteboard"
+}
 face g Tab WhitespaceDiagnosticError
 face g Newline Whitespace
 face g NonBreakingSpace WhitespaceDiagnosticError

@@ -21,3 +21,4 @@ map -docstring 'quit current client' global user <c-q> ':quit<ret>'
 map -docstring 'delete current buffer' global user <c-w> ':delete-buffer<ret>'
 map -docstring 'save current buffer to its file' global user <c-s> ':write<ret>'
 map -docstring 'goto last accessed buffer' global user <c-a> 'ga'
+map -docstring "copy selected text to the system clipboard" g u y ":clipboard-copy<ret>"

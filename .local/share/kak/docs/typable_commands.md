@@ -8,6 +8,8 @@ Command | Description
 `:theme` | load theme
 `:open` | open files in the user’s preferred application
 `:open-config` | open config file
+`:clipboard-copy` | copy selected text to the system clipboard
+`:show-clipboard-provider` | show the clipboard provider name
 `:list-buffers` | list buffers
 `:rearrange-buffers` | rearrange buffers in the buffer list
 `:new-buffer` | create a new scratch buffer

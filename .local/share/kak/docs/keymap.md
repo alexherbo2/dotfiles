@@ -67,6 +67,7 @@ Command | Description
 `ctrl-e` | open file explorer
 `space e` | open file explorer
 `space f` | open file picker
+`space y` | copy selected text to the system clipboard
 `space w` | enter window mode
 `space o` | open files in the user’s preferred application
 `space o enter` | `*find*` open selected files in the user’s preferred application

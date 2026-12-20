@@ -1,3 +1,4 @@
+set -add g clipboard_providers "terminal"
 hook g GlobalSetOption "clipboard_provider=terminal" %{
   set g clipboard_copy_command "sh"
   set g clipboard_copy_args "-c" %{

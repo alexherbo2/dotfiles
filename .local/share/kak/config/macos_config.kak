@@ -1,4 +1,5 @@
 hook g User "CONFIG_PLATFORM=Darwin" %{
+  set g clipboard_provider "pasteboard"
   set g open_command "open"
   set g open_args
   hook g BufSetOption "filetype=ls" %{

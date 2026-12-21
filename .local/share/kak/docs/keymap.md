@@ -5,7 +5,10 @@ TODO: Document keyboard mappings.
 Command | Description
 --- | ---
 `'` | execute next key as alt key
-`alt-escape` | delete current buffer
+`ctrl-q` | quit current client
+`ctrl-w` | delete current buffer
+`ctrl-s` | save current buffer to its file
+`ctrl-a` | goto last accessed buffer
 `j` | move cursor visual line down
 `k` | move cursor visual line up
 `shift-j` | extend cursor visual line down
@@ -78,10 +81,6 @@ Command | Description
 `space o m` | `*ls*` open selected files in mpv
 `space o i` | `*ls*` show file status
 `space o shift-i` | `*ls*` estimate file space usage
-`space ctrl-q` | quit current client
-`space ctrl-w` | delete current buffer
-`space ctrl-s` | save current buffer to its file
-`space ctrl-s` | goto last accessed buffer
 `alt-space` | open text finder
 `~` | enter letter case mode
 `~` ... | ...

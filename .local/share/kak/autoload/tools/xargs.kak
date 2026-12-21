@@ -16,6 +16,6 @@ aliases: []
   eval -save-regs "a" %{
     new-buffer "*xargs*"
     reg "a" %arg{@}
-    exec """a<a-R>"
+    exec """a<a-P>"
   }
 }

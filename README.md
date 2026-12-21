@@ -13,6 +13,7 @@ Coming soon at https://imgur.com/a/0000000.
 - Language server support—Type `:initialize_lsp enter` to initialize the LSP client.
 - Tree-sitter integration—Type `:initialize_tree_sitter enter` to initialize Tree-sitter.
 - Extension to common UNIX tools—such as the `:cp`, `:mv` and `:rm` commands.
+- Text-based user interface—such as the `*ls*`, `*find*` and `*grep*` buffers.
 - Integrated terminal—Kamux comes with an integrated terminal emulator that uses tmux as its backend.
 Press `ctrl-space` to open the terminal and `ctrl-z` to dismiss it.
 - File finder—Press `space f` to find files.

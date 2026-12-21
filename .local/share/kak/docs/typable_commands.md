@@ -24,6 +24,7 @@ Command | Description
 `:chmod` | change the file mode
 `:chown` | change the file ownership
 `:xargs` | show args
+`:sort` | sort selection contents
 `:chr` | show information about each character in selection
 `:du` | estimate file space usage
 `:stat` | show file status

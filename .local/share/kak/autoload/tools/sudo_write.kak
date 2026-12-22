@@ -2,7 +2,7 @@ def sudo-write %{
   eval %sh{
     if [ -z "$kak_buffile" ]
     then
-      echo "fail 'Can’t save with no path set!'"
+      echo "fail 'ERROR: Can’t save with no path set!'"
       exit 1
     fi
   }

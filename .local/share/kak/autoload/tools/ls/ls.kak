@@ -26,7 +26,7 @@ config_options: []
         then
           echo 'ls_impl %arg{1}'
         else
-          echo 'fail "error: “%arg{1}” is not a file or directory"'
+          echo 'fail "ERROR: “%arg{1}” is not a file or directory"'
           exit 1
         fi
         ;;

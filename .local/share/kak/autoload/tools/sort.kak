@@ -13,8 +13,15 @@ description: sort selection contents.
 config_options: []
 aliases: []
 " sort -params .. %{
-  eval -save-regs "a" %{
+  eval -save-regs "ae" %{
+    try %{
+      exec -draft "<a-k>\0<ret>"
+      reg e "fail ""Can’t sort selection contents with null bytes."""
+    } catch %{
+      reg e ""
+    }
+    eval %reg{e}
     reg "a" %arg{@}
-    exec "y:n<ret><a-P>a<c-v><c-@><esc><a-_>|sort -z <c-r><a-a><ret>S\x00<ret>y:db<ret>R"
+    exec "y:n<ret><a-P>a<c-v><c-@><esc><a-_>|sort -z <c-r><a-a><ret>S\0<ret>y:db<ret>R"
   }
 }

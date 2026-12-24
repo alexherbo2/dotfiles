@@ -24,3 +24,10 @@ def find-buffers -params 1 %{
 }
 
 compl find-buffers buffer
+
+def -hidden find_buffers_bang -params 1 %{
+  n "*find*"
+  find-buffers %arg{1}
+}
+compl find_buffers_bang buffer
+alias g find-buffers! find_buffers_bang

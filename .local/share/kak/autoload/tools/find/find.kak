@@ -66,6 +66,12 @@ config_options: ["find_command", "find_args"]
 
 compl find file
 
+def -hidden find_bang -params .. %{
+  fifo -name '*find*' -- %opt{find_command} %opt{find_args} %arg{@}
+}
+compl find_bang file
+alias g find! find_bang
+
 def -hidden enter_command_mode_with_find_context %{
   prompt "(find):" -command-completion %{
     set b find_selected_entries

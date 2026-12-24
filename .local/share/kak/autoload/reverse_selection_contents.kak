@@ -1,3 +1,9 @@
 def -hidden reverse_selection_contents %{
-  exec ':reg """"; eval -itersel ''reg """" %reg{.} %reg{"}''<ret>R'
+  eval -save-regs "a" %{
+    reg "a"
+    eval -itersel %{
+      reg "a" %reg{.} %reg{a}
+    }
+    exec """aR"
+  }
 }

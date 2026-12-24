@@ -8,22 +8,29 @@
 # doc: no
 # tests: no
 def grep-buffers -params 1 %{
-  eval -save-regs "/""" %{
+  eval -save-regs "/" %{
     reg / %arg{1}
-    reg """"
-    try %{
-      exec -buffer "*grep*" -save-regs "" "%%y"
-    }
-    edit! -scratch "*grep*"
-    edit! -scratch -debug "kakoune://debug/grep"
-    eval -no-hooks -buffer "*" -verbatim -- try %{
-      exec "%%s<ret>x<a-s>"
-      eval -itersel -save-regs """" %{
-        reg """" "%val{bufname}:%val{cursor_line}:%reg{.}"
-        exec -buffer "kakoune://debug/grep" "gep"
+    edit -scratch "*grep*"
+    xargs %val{buflist}
+    exec "<a-K>\A\*grep\*\z<ret>"
+    eval -itersel %{
+      eval -no-hooks -buffer "%reg{.}" -verbatim -- try %{
+        exec "%%s<ret>x<a-s>"
+        eval -itersel -save-regs """" %{
+          reg """" "%val{bufname}:%val{cursor_line}:%reg{.}"
+          exec -buffer "*grep*" "gep"
+        }
       }
     }
-    exec "d%%y:db<ret>Rgg"
-    exec -buffer "*grep*" "P"
+    db
+    exec "gg"
+    try %{
+      exec "<a-k>\n<ret>d"
+    }
   }
 }
+def -hidden grep_buffers_bang -params 1 %{
+  n "*grep*"
+  grep-buffers %arg{1}
+}
+alias g grep-buffers! grep_buffers_bang

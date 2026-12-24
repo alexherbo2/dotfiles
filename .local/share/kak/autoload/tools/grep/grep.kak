@@ -19,11 +19,17 @@ def -docstring '
 usage: grep [options] [pattern] [paths]
 description: search files for a pattern.
 config_options: ["grep_command", "grep_args"]
-' grep -params .. %{
+' grep -params 1.. %{
   fifo -append -name '*grep*' -- %opt{grep_command} %opt{grep_args} %arg{@}
 }
 
 complete-command grep file
+
+def -hidden grep_bang -params 1.. %{
+  fifo -name '*grep*' -- %opt{grep_command} %opt{grep_args} %arg{@}
+}
+compl grep_bang file
+alias g grep! grep_bang
 
 def -hidden jump_to_references %{
   eval -no-hooks -draft %{

@@ -16,9 +16,9 @@ aliases: []
   eval -save-regs "ae" %{
     try %{
       exec -draft "<a-k>\0<ret>"
-      reg e "fail ""ERROR: Can’t sort selection contents with null bytes."""
+      reg "e" "fail ""ERROR: Can’t sort selection contents with null bytes."""
     } catch %{
-      reg e ""
+      reg "e" ""
     }
     eval %reg{e}
     reg "a" %arg{@}

@@ -40,18 +40,18 @@ find_args: ["-c", "find...", "--"]
   shift "$((OPTIND - 1))"
   case "$#" in
     2)
-      find $find_flags -- "$2" -type 'f' -name "$1"
+      find $find_flags -- "$2" -name "$1" -exec ls -d -p -- {} +
       ;;
     1)
-      find $find_flags . -type 'f' -name "$1"
+      find $find_flags . -name "$1" -exec ls -d -p -- {} +
       ;;
     0)
-      find $find_flags . -type 'f'
+      find $find_flags . -exec ls -d -p -- {} +
       ;;
     *)
       find_name="$1"
       shift
-      find $find_flags -- "$@" -type 'f' -name "$find_name"
+      find $find_flags -- "$@" -name "$find_name" -exec ls -d -p -- {} +
       ;;
   esac
 } '--'
@@ -88,7 +88,16 @@ def -hidden enter_command_mode_with_find_context %{
 def -hidden jump_to_files %{
   eval -draft %{
     select_find_entries 1
-    eval -itersel %{
+    eval -draft -verbatim try %{
+      exec '<a-,><a-K>/\z<ret>'
+      eval -itersel %{
+        eval -draft -verbatim edit -existing -- %val{selection}
+      }
+    }
+    eval -draft -verbatim try %{
+      exec ',<a-k>/\z<ret>'
+      eval -client %val{client} -verbatim ls %val{selection}
+    } catch %{
       eval -client %val{client} -verbatim edit -existing -- %val{selection}
     }
   }

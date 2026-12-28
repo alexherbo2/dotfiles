@@ -1,1 +1,1 @@
-add-highlighter shared/ls regex '^[^\n]*/$' 0:value
+add-highlighter shared/ls regex "^\N+/$" 0:value

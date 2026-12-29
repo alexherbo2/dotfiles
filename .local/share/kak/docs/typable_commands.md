@@ -37,7 +37,7 @@ Command | Description
 `:git-rm` | TODO
 `:git-add` | TODO
 `:git-commit` | TODO
-`:git-status` | TODO
+`:git-status` | show changed files
 `:git-ls-files` | TODO
 `:git-grep` | TODO
 `:git-mv` | TODO

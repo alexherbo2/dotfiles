@@ -8,7 +8,12 @@
 # doc: no
 # tests: no
 decl -hidden str-list git_status_selected_entries
-def git-status -params .. %{
+def -docstring "
+usage: git-status [files]
+description: show changed files.
+config_options: []
+aliases: []
+" git-status -params .. %{
   fifo -name '*git_status*' sh -c %{
     git status -z --no-renames -- "$@" |
     tr '\0' '\n'

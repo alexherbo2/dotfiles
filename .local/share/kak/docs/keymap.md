@@ -67,9 +67,10 @@ Command | Description
 `shift-y` | save selections in append mode
 `ctrl-n` | iterate next selection
 `ctrl-p` | iterate previous selection
-`ctrl-e` | open file explorer
 `space e` | open file explorer
-`space f` | open file picker
+`space f` | find files
+`space b` | list buffers
+`space g` | show changed files
 `space y` | copy selected text to the system clipboard
 `space w` | enter window mode
 `space o` | open files in the user’s preferred application

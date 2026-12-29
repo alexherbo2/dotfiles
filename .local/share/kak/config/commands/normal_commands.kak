@@ -30,11 +30,7 @@ map -docstring 'toggle_comments_with_config' global normal '#' ':toggle_comments
 map -docstring 'select whole lines or extend line down' global normal x ':select_whole_lines_or_extend_line_down<ret>'
 map -docstring 'keep primary selection and collapse selections' global normal <esc> ',;<esc>'
 map -docstring 'enter command mode' global normal <ret> :
-map -docstring 'open file explorer' global normal <c-e> ':explore-file-directory<ret>'
-map -docstring 'list buffers' global normal <c-E> ':list-buffers<ret>'
-map -docstring 'open a new terminal' global normal <c-space> ':terminal<ret>'
 map -docstring 'select visual block' global normal <c-v> ':select_visual_block<ret>'
-map -docstring 'enter window mode' global normal <c-w> ':enter_window_mode<ret>'
 map -docstring 'open text finder' global normal <a-space> ':open_text_finder<ret>'
 map -docstring "execute next key as alt key" global normal "'" ":execute_next_key_as_alt_key<ret>"
 map global normal G ''

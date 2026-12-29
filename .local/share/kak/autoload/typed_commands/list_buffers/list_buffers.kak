@@ -53,10 +53,9 @@ def -hidden enter_command_mode_with_buffer_context %{
 
 def -hidden jump_to_buffers %{
   eval -draft %{
+    exec ",;"
     select_buffer_list_entries 1
-    eval -itersel %{
-      eval -client %val{client} -verbatim buffer -- %val{selection}
-    }
+    eval -client %val{client} -verbatim buffer -- %val{selection}
   }
 }
 

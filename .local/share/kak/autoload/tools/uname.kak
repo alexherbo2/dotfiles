@@ -7,11 +7,11 @@
 # dependencies: ["fifo"]
 # doc: yes
 # tests: no
-def -docstring '
-usage: uname
+def -docstring "
+usage: uname [options]
 description: show the operating system name.
 config_options: []
 aliases: []
-' uname %{
-  fifo -name "*uname*" uname
+" uname -params .. %{
+  fifo -name "*uname*" uname %arg{@}
 }

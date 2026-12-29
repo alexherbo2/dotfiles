@@ -16,3 +16,4 @@ map -docstring 'yank selected text to the terminal clipboard' global user y ':ya
 map -docstring 'open goto line prompt' global user G ':open_goto_line_prompt<ret>'
 map -docstring 'open text highlighter prompt' global user '*' ':open_text_highlighter_prompt<ret>'
 map -docstring "copy selected text to the system clipboard" g u y ":clipboard-copy<ret>"
+map -docstring "evaluate selected text with the bc utility" g u = ":bc<ret>"

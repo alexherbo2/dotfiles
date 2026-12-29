@@ -8,10 +8,10 @@
 # doc: yes
 # tests: no
 def -docstring "
-usage: pwd
+usage: pwd [options]
 description: show the current working directory name.
 config_options: []
 aliases: []
-" pwd %{
-  fifo -name "*pwd*" pwd
+" pwd -params .. %{
+  fifo -name "*pwd*" pwd %arg{@}
 }

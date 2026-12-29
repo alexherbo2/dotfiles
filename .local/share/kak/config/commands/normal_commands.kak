@@ -22,8 +22,6 @@ map -docstring 'enter sticky unimpaired left mode' global normal '{' ':enter_sti
 map -docstring 'enter sticky unimpaired right mode' global normal '}' ':enter_sticky_unimpaired_right_mode<ret>'
 map -docstring 'save selections in append mode' global normal Y '<a-Z>a'
 map -docstring 'select_highlights' global normal <a-%> ':select_highlights<ret>'
-map -docstring 'increment_selected_numbers' global normal <c-a> ':increment_selected_numbers %val{count}<ret>'
-map -docstring 'decrement_selected_numbers' global normal <c-x> ':decrement_selected_numbers %val{count}<ret>'
 map -docstring 'iterate next selection' global normal <c-n> ':iterate_next_selection %val{register} %val{count}<ret>'
 map -docstring 'iterate previous selection' global normal <c-p> ':iterate_previous_selection %val{register} %val{count}<ret>'
 map -docstring 'toggle_comments_with_config' global normal '#' ':toggle_comments_with_config<ret>'

@@ -25,6 +25,8 @@ Command | Description
 `:chown` | change the file ownership
 `:xargs` | show args
 `:sort` | sort selection contents
+`:bc` | evaluate selected text with the bc utility
+`:printf` | format selected text with the printf utility
 `:chr` | show information about each character in selection
 `:du` | estimate file space usage
 `:stat` | show file status

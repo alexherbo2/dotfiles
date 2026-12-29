@@ -72,6 +72,7 @@ Command | Description
 `space b` | list buffers
 `space g` | show changed files
 `space y` | copy selected text to the system clipboard
+`space =` | evaluate selected text with the bc utility
 `space w` | enter window mode
 `space o` | open files in the user’s preferred application
 `space o enter` | `*find*` open selected files in the user’s preferred application

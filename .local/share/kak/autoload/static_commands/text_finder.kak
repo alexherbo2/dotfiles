@@ -16,7 +16,9 @@ def open_text_finder %{
     cat -- "$fifo"
     unlink -- "$fifo"
   } %{
-    reg / "^\Q%val{text}\E\n"
-    exec "genvv<esc>"
+    eval -save-regs "/" %{
+      reg "/" "^\Q%val{text}\E\n"
+      exec "genvv<esc>:echo<ret>"
+    }
   }
 }

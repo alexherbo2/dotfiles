@@ -29,7 +29,7 @@ map -docstring 'select whole lines or extend line down' global normal x ':select
 map -docstring 'keep primary selection and collapse selections' global normal <esc> ',;<esc>'
 map -docstring 'enter command mode' global normal <ret> :
 map -docstring 'select visual block' global normal <c-v> ':select_visual_block<ret>'
-map -docstring 'open text finder' global normal <a-space> ':open_text_finder<ret>'
+map -docstring 'open text finder' global normal <tab> ':open_text_finder<ret>'
 map -docstring "execute next key as alt key" global normal "'" ":execute_next_key_as_alt_key<ret>"
 map global normal G ''
 map -docstring 'quit current client' g n <c-q> ':quit<ret>'

@@ -83,7 +83,7 @@ Command | Description
 `space o m` | `*ls*` open selected files in mpv
 `space o i` | `*ls*` show file status
 `space o shift-i` | `*ls*` estimate file space usage
-`alt-space` | open text finder
+`tab` | open text finder
 `~` | enter letter case mode
 `~` ... | ...
 `i` | enter insert mode

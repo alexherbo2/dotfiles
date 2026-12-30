@@ -12,8 +12,8 @@ grep_command: "grep"
 ' str grep_command 'grep'
 
 decl -docstring '
-grep_args: ["-R", "-I", "-H", "-n"]
-' str-list grep_args '-R' '-I' '-H' '-n'
+grep_args: ["-R", "-I", "-H", "-n", "-E"]
+' str-list grep_args '-R' '-I' '-H' '-n' '-E'
 
 def -docstring '
 usage: grep [options] [pattern] [paths]

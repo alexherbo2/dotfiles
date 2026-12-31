@@ -35,6 +35,9 @@ map -docstring 'add new line above selected text' global unimpaired_left <space>
 map -docstring 'copy selection line up' global unimpaired_left c <a-C>
 map -docstring 'copy selected lines up' global unimpaired_left d ':copy_selected_lines_up %val{count}<ret>'
 map -docstring 'move selected lines up' global unimpaired_left D ':move_selected_lines_up %val{count}<ret>'
+map -docstring 'jump backward in jump list' global unimpaired_left j '<c-o>'
+map -docstring 'enter sticky unimpaired left mode' global unimpaired_left [ ':enter_sticky_unimpaired_left_mode<ret>'
+map -docstring 'enter sticky unimpaired right mode' global unimpaired_left ] ':enter_sticky_unimpaired_right_mode<ret>'
 map -docstring 'jump to previous buffer' global unimpaired_left b ':buffer-previous<ret>'
 map -docstring 'jump to previous file in directory' global unimpaired_left n ':jump_to_previous_file_or_directory<ret>'
 map -docstring 'jump to previous reference' global unimpaired_left g ':jump_to_previous_reference<ret>'

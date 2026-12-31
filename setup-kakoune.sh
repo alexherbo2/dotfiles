@@ -92,11 +92,13 @@ case "$(gum choose --show-help="no" --header="setup-kakoune:" "install" "uninsta
     gum format "PATH=~/.local/bin:\$PATH"
     gum format "PATH=~/.cargo/bin:\$PATH"
     gum format "KAKOUNE_RUNTIME=~/~kakoune/kakoune-config/.local/share/kak"
-    gum format "You may want to add the following environment variables from your shell profile:"
+    gum format "You may want to add the following environment variables to your shell profile:"
     gum format "KAKOUNE_POSIX_SHELL=/bin/dash"
     gum format "KAKOUNE_POSIX_SHELL=/opt/homebrew/bin/dash"
     gum format "KAKOUNE_CONFIG_DIR=~/.config/kak"
     gum format "KAKOUNE_CONFIG_DIR=/dev/null"
+    gum format "You may want to add the following aliases to your shell profile:"
+    gum format "alias k=\"kak -l | fzy | xargs -o kak -c\""
     ;;
   "uninstall")
     if [ -d ~/~kakoune/kakoune-config ]

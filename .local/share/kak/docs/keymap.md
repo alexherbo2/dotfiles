@@ -94,6 +94,9 @@ Command | Description
 `[ c` | copy selection line up
 `[ d` | copy selected lines up
 `[ shift-d` | move selected lines up
+`[ j` | jump backward in jump list
+`[ [` | enter sticky unimpaired left mode
+`[ ]` | enter sticky unimpaired right mode
 `[` ... | ...
 `]` | enter unimpaired right mode
 `] ;` | move selection face forward
@@ -101,6 +104,9 @@ Command | Description
 `] c` | copy selection line down
 `] d` | copy selected lines down
 `] shift-d` | move selected lines down
+`] j` | jump forward in jump list
+`] [` | enter sticky unimpaired left mode
+`] ]` | enter sticky unimpaired right mode
 `]` ... | ...
 `{` | enter sticky unimpaired left mode
 `}` | enter sticky unimpaired right mode

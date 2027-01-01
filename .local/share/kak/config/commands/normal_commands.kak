@@ -29,10 +29,12 @@ map -docstring 'select whole lines or extend line down' global normal x ':select
 map -docstring 'keep primary selection and collapse selections' global normal <esc> ',;<esc>'
 map -docstring 'enter command mode' global normal <ret> :
 map -docstring 'select visual block' global normal <c-v> ':select_visual_block<ret>'
-map -docstring 'open text finder' global normal <tab> ':open_text_finder<ret>'
 map -docstring "execute next key as alt key" global normal "'" ":execute_next_key_as_alt_key<ret>"
 map global normal G ''
 map -docstring 'quit current client' g n <c-q> ':quit<ret>'
 map -docstring 'delete current buffer' g n <c-w> ':delete-buffer<ret>'
 map -docstring 'save current buffer to its file' g n <c-s> ':write<ret>'
 map -docstring 'goto last accessed buffer' g n <c-a> 'ga'
+map -docstring "scroll down" g n <c-e> "vj"
+map -docstring "scroll up" g n <c-y> "vk"
+map -docstring "save position in jump list" g n <c-x> "<c-s>"

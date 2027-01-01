@@ -5,10 +5,26 @@ TODO: Document keyboard mappings.
 Command | Description
 --- | ---
 `'` | execute next key as alt key
+`:` | enter command mode
 `ctrl-q` | quit current client
 `ctrl-w` | delete current buffer
 `ctrl-s` | save current buffer to its file
 `ctrl-a` | goto last accessed buffer
+`ctrl-o` | jump backward in jump list
+`ctrl-i` | jump forward in jump list
+`ctrl-x` | save position in jump list
+`ctrl-e` | scroll down
+`ctrl-y` | scroll up
+`ctrl-f` | scroll one page down
+`ctrl-b` | scroll one page up
+`ctrl-d` | scroll half page down
+`ctrl-u` | scroll half page up
+`shift-v j` | scroll down
+`shift-v k` | scroll up
+`shift-v h` | scroll left
+`shift-v l` | scroll right
+`g g` | go to the top of the file
+`g e` | go to the bottom of the file
 `j` | move cursor visual line down
 `k` | move cursor visual line up
 `shift-j` | extend cursor visual line down
@@ -83,7 +99,7 @@ Command | Description
 `space o m` | `*ls*` open selected files in mpv
 `space o i` | `*ls*` show file status
 `space o shift-i` | `*ls*` estimate file space usage
-`tab` | open text finder
+`space space` | open text finder
 `~` | enter letter case mode
 `~` ... | ...
 `i` | enter insert mode

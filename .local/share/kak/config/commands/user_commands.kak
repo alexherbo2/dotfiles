@@ -15,5 +15,6 @@ map -docstring 'enter lsp mode' global user l ':enter_lsp_mode<ret>'
 map -docstring 'yank selected text to the terminal clipboard' global user y ':yank_selected_text_to_terminal_clipboard<ret>'
 map -docstring 'open goto line prompt' global user G ':open_goto_line_prompt<ret>'
 map -docstring 'open text highlighter prompt' global user '*' ':open_text_highlighter_prompt<ret>'
+map -docstring "open text finder" g u <space> ":open_text_finder<ret>"
 map -docstring "copy selected text to the system clipboard" g u y ":clipboard-copy<ret>"
 map -docstring "evaluate selected text with the bc utility" g u = ":bc<ret>"

@@ -16,14 +16,16 @@ Coming soon at https://imgur.com/a/0000000.
 - Text-based user interface—such as the `*ls*`, `*find*` and `*grep*` buffers.
 - Integrated terminal—Kamux comes with an integrated terminal emulator that uses tmux as its backend.
 Press `ctrl-space` to open the terminal and `ctrl-z` to dismiss it.
+`DEPRECATED`
 - File finder—Press `space f` to find files.
-- Text finder—Press `alt-space` to quickly find text in the current document.
+- Text finder—Press `space space` to quickly find text in the current document.
 - Multi-buffers—Uses a grep-like buffer interface to write changes to multiple buffers.
 Simply select the lines you’d like to change in a `*grep*` buffer and type `:w enter`.
-- File explorer—Press `ctrl-e` to explore directory of current file.
+- File explorer—Press `space e` to explore directory of current file.
 - Project-wide search—Press `space slash` to search your entire project.
 - Splitting panes—To split a pane, press `ctrl-w ctrl-s` for horizontal split or `ctrl-w ctrl-v` for vertical split. To cycle focus among different panes, press `ctrl-w ctrl-w` to cycle forwards.
 Note: These commands require Kamux.
+`DEPRECATED`
 - Themes—To choose a theme, type `:theme <theme_name> enter`.
 - Surround mode—Press `m s "` to surround selected text with double quote string.
 - Jump mode—Press `g w` to jump to a two-character label.
